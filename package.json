@@ -1,0 +1,15 @@
+{
+  "name": "game-recruitment-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for game recruitment with anonymous participation",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": ["discord", "bot", "game", "recruitment"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
